@@ -1,4 +1,4 @@
-#Login & Registration System
+# Login & Registration System
 
 A simple **C++ Login and Registration System** that demonstrates user authentication using **file handling, input validation, and console-based UI enhancements**. The system allows users to create accounts, securely validate login credentials against stored records, and receive color-coded feedback throughout the application.
 
